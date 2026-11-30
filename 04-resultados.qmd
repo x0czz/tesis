@@ -281,6 +281,7 @@ La @tbl-independientes describe las variables independientes a nivel de estudian
 
 ```{r}
 #| label: tbl-independientes
+#| tbl-cap-location: bottom
 #| tbl-cap: "Descriptivos de las variables independientes a nivel de estudiante. Cada variable corresponde al promedio de las respuestas del estudiante en las olas en que participa (en las dimensiones de la creencia meritocrática, el promedio entre el índice de la ola 1 y el de la ola 2). La última columna presenta la media (desviación estándar) de esos promedios y, en las variables dicotómicas, el porcentaje. Para las variables ordinales se presenta el porcentaje de respuestas en cada categoría, ponderando a cada estudiante por igual; en las dimensiones, la distribución corresponde a cada uno de sus dos ítems. Muestra analítica."
 #| echo: false
 cats <- c("Muy en desacuerdo", "En desacuerdo", "De acuerdo", "Muy de acuerdo")
